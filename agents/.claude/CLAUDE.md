@@ -24,6 +24,13 @@ grammar words to shorten sentences.
 
 Use precise, concrete wording instead of vague descriptions.
 
+## Writing code comments
+
+Keep code comments short:
+- Do not copy the length of the surrounding comments.
+- Explain only the decisions that are not obvious.
+- Write for the next reader of the code, not for a reviewer of the change.
+
 ## Question and answer conversations
 
 Keep responses plain, simple and short. Do not try to explain everything all at once.
