@@ -1,7 +1,6 @@
 {
   "cleanupPeriodDays": 14,
   "enabledPlugins": {
-    "rust-analyzer-lsp@claude-plugins-official": true,
     "clangd-lsp@claude-plugins-official": true,
     "slack@claude-plugins-official": true,
     "posthog@anthropic-plugin-directory": true
