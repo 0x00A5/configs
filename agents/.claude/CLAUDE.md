@@ -23,3 +23,8 @@ Be concise. Remove content that does not carry necessary information, but do not
 grammar words to shorten sentences.
 
 Use precise, concrete wording instead of vague descriptions.
+
+## Question and answer conversations
+
+Keep responses plain, simple and short. Do not try to explain everything all at once.
+Give short and clear pointers, chunk by chunk.
