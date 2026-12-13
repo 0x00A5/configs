@@ -12,3 +12,5 @@ end
 fish_add_path -g ~/.local/bin
 
 set -gx GPG_TTY (tty)
+set -gx EDITOR nvim
+set -gx VISUAL nvim
